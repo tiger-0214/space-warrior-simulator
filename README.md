@@ -107,6 +107,5 @@ This project demonstrates **interface-driven design** and **Strategy Pattern** â
 
 ## Author
 
-**Tiger (Qingming Li)**  
-Data Structures Coursework  
-Coventry University â†’ UCL Data Science & Machine Learning MSc (2026)
+**Tiger**  
+- Completion Date: 2025
