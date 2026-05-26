@@ -85,6 +85,26 @@ mvn test
 - **Testing**: JUnit Jupiter 5.9
 - **Coverage**: JaCoCo 0.8.10
 
+## Build & Test
+
+```bash
+# Compile
+mvn clean compile
+
+# Run tests with coverage
+mvn test
+
+# Generate coverage report (JaCoCo)
+mvn jacoco:report
+# Open target/site/jacoco/index.html
+```
+
+## Why This Matters for Your Career
+
+This project demonstrates **interface-driven design** and **Strategy Pattern** — the foundation of clean, extensible OOP. Combined with 100% test coverage via JUnit and JaCoCo, it proves you write testable, maintainable code — exactly what technical interviewers look for.
+
+---
+
 ## Author
 
 **Tiger (Qingming Li)**  
